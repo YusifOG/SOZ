@@ -1,0 +1,822 @@
+w006	They live nearby.	Onlar yaxınlıqda yaşayırlar.
+w013	This is my own room.	Bu mənim öz otağımdır.
+w015	My bag is there.	Çantam oradadır.
+w016	Where is the bus stop?	Avtobus dayanacağı haradadır?
+w019	How are you?	Necəsən?
+w020	Why are you late?	Niyə gecikmisən?
+w025	I sometimes walk to work.	Mən bəzən işə piyada gedirəm.
+w027	Please say that again.	Zəhmət olmasa, bunu yenə de.
+w029	She lives alone.	O, tək yaşayır.
+w030	I only have one pen.	Mənim yalnız bir qələmim var.
+w031	I have already eaten.	Mən artıq yemişəm.
+w033	Maybe it will rain.	Bəlkə yağış yağacaq.
+w034	Yes, I understand.	Bəli, başa düşürəm.
+w035	Yes, I'm ready.	Hə, hazıram.
+w036	No, thank you.	Xeyr, sağ olun.
+w040	We bought bread and milk.	Biz çörək və süd aldıq.
+w041	I am tired, but I can help.	Yorğunam, amma kömək edə bilərəm.
+w042	The room is small, but it is comfortable.	Otaq kiçikdir, lakin rahatdır.
+w043	Would you like tea or coffee?	Çay ya da qəhvə istəyirsiniz?
+w047	I went with my sister.	Mən bacımla getdim.
+w048	He works as a teacher.	O, müəllim kimi işləyir.
+w050	We stayed home because of the rain.	Yağışa görə evdə qaldıq.
+w051	Wait until five.	Saat beşə qədər gözlə.
+w053	The weather is bad today.	Bu gün hava pisdir.
+w054	We need a big table.	Bizə böyük masa lazımdır.
+w055	This room is small.	Bu otaq kiçikdir.
+w056	I bought a new phone.	Mən yeni telefon aldım.
+w057	This is an old chair.	Bu köhnə stuldur.
+w058	We have the same book.	Bizdə eyni kitab var.
+w059	Can I have another cup?	Başqa fincan ala bilərəm?
+w060	I read every day.	Mən hər gün oxuyuram.
+w061	All the windows are open.	Bütün pəncərələr açıqdır.
+w062	A passport is necessary for this trip.	Bu səfər üçün pasport lazımdır.
+w063	Every person needs water.	Hər insana su lazımdır.
+w065	The woman is waiting outside.	Qadın çöldə gözləyir.
+w066	The man is carrying a bag.	Kişi çanta daşıyır.
+w068	The baby is sleeping.	Körpə yatır.
+w069	The boy is playing in the yard.	Oğlan həyətdə oynayır.
+w070	The girl is reading a book.	Qız kitab oxuyur.
+w073	My father is at work.	Atam işdədir.
+w074	A parent must sign this form.	Valideyn bu formanı imzalamalıdır.
+w075	My sister studies English.	Bacım ingilis dili öyrənir.
+w076	My brother is cooking.	Qardaşım yemək bişirir.
+w077	My grandmother makes delicious soup.	Nənəm dadlı şorba bişirir.
+w078	My grandfather lives in Baku.	Babam Bakıda yaşayır.
+w079	Their son is six years old.	Onların oğlu altı yaşındadır.
+w080	Her husband works here.	Onun əri burada işləyir.
+w081	His wife is a doctor.	Onun arvadı həkimdir.
+w082	My spouse is a teacher.	Həyat yoldaşım müəllimdir.
+w083	Her grandchild is visiting today.	Onun nəvəsi bu gün qonaq gəlir.
+w085	Our neighbor is very kind.	Qonşumuz çox mehribandır.
+w088	Please write your last name.	Zəhmət olmasa, soyadınızı yazın.
+w090	A relative is staying with us.	Bir qohumumuz bizdə qalır.
+w091	My uncle is my father's brother.	Əmim atamın qardaşıdır.
+w092	My uncle is my mother's brother.	Dayım anamın qardaşıdır.
+w093	My aunt is my father's sister.	Bibim atamın bacısıdır.
+w094	My aunt is my mother's sister.	Xalam anamın bacısıdır.
+w095	My cousin is my uncle's son.	Əmioğlum əmimin oğludur.
+w096	My cousin is my uncle's daughter.	Əmiqızım əmimin qızıdır.
+w097	They are engaged.	Onlar nişanlıdırlar.
+w098	The couple lives nearby.	Cütlük yaxınlıqda yaşayır.
+w099	The population of the city is growing.	Şəhərin əhalisi artır.
+w100	Only one person can enter at a time.	Eyni vaxtda yalnız bir şəxs daxil ola bilər.
+w101	My colleague helped me.	Həmkarım mənə kömək etdi.
+w102	The customer asked for a receipt.	Müştəri qəbz istədi.
+w103	The salesperson showed me a jacket.	Satıcı mənə pencək göstərdi.
+w104	The driver stopped the bus.	Sürücü avtobusu saxladı.
+w105	I have an appointment with the doctor.	Həkim qəbuluna yazılmışam.
+w107	Everyone has a unique personality.	Hər kəsin özünəməxsus şəxsiyyəti var.
+w108	He has a calm disposition.	Onun sakit xasiyyəti var.
+w109	We have a good relationship.	Bizim yaxşı münasibətimiz var.
+w110	Good communication is important at work.	İşdə yaxşı ünsiyyət vacibdir.
+w111	The workers showed solidarity.	İşçilər həmrəylik göstərdilər.
+w115	Please put the milk in the refrigerator.	Zəhmət olmasa, südü soyuducuya qoy.
+w116	I would like a glass of juice.	Bir stəkan şirə istərdim.
+w118	The meat is ready.	Ət hazırdır.
+w119	We are having fish for dinner.	Şam yeməyində balıq yeyirik.
+w120	I cooked chicken for lunch.	Nahar üçün toyuq bişirdim.
+w121	This soup contains beef.	Bu şorbada mal əti var.
+w122	We cooked mutton with potatoes.	Qoyun ətini kartofla bişirdik.
+w123	I ate an egg for breakfast.	Səhər yeməyində bir yumurta yedim.
+w124	Would you like some cheese?	Bir az pendir istəyirsiniz?
+w125	I eat plain yogurt with rice.	Mən düyünü qatıqla yeyirəm.
+w126	Spread some butter on the bread.	Çörəyin üstünə bir az kərə yağı çək.
+w127	Heat the oil in a pan.	Tavada yağı qızdır.
+w128	This soup needs salt.	Bu şorbaya duz lazımdır.
+w129	I drink tea without sugar.	Mən çayı şəkərsiz içirəm.
+w131	Add a little honey.	Bir az bal əlavə et.
+w132	The rice is cooked.	Düyü bişib.
+w133	Peel a potato.	Bir kartof soy.
+w134	Cut the onion into small pieces.	Soğanı kiçik hissələrə doğra.
+w135	This sauce has garlic in it.	Bu sousda sarımsaq var.
+w136	Slice the tomato.	Pomidoru dilimlə.
+w137	Wash the cucumber first.	Əvvəlcə xiyarı yu.
+w140	This pear is sweet.	Bu armud şirindir.
+w141	I packed a banana for lunch.	Nahar üçün bir banan götürdüm.
+w142	Would you like an orange?	Portağal istəyirsən?
+w143	Put a slice of lemon in my tea.	Çayıma bir dilim limon qoy.
+w144	This pomegranate is ripe.	Bu nar yetişib.
+w146	I ate a strawberry.	Bir çiyələk yedim.
+w147	We shared a watermelon.	Biz bir qarpızı bölüşdük.
+w149	Breakfast is ready.	Səhər yeməyi hazırdır.
+w150	Let's have lunch together.	Gəl naharı birlikdə yeyək.
+w151	Dinner is at seven.	Şam yeməyi saat yeddidədir.
+w152	I eat fruit every day.	Mən hər gün meyvə yeyirəm.
+w153	These vegetables are fresh.	Bu tərəvəzlər təzədir.
+w154	I made a salad.	Mən salat hazırladım.
+w155	The soup is hot.	Şorba istidir.
+w156	Remove the pit from the peach.	Şaftalının çəyirdəyini çıxar.
+w157	Throw away the banana peel.	Bananın qabığını at.
+w158	We need flour to make bread.	Çörək bişirmək üçün bizə un lazımdır.
+w159	Let the dough rest.	Xəmiri dincəlməyə qoy.
+w160	Serve the jam with clotted cream.	Mürəbbəni qaymaqla ver.
+w161	Add a spoonful of sour cream.	Bir qaşıq xama əlavə et.
+w162	I bought curd cheese.	Mən kəsmik aldım.
+w163	Crack a walnut.	Bir qoz sındır.
+w164	This chocolate contains hazelnuts.	Bu şokoladda fındıq var.
+w165	I ate a handful of almonds.	Bir ovuc badam yedim.
+w166	Soak the chickpeas overnight.	Noxudu gecədən islat.
+w167	The beans are cooked.	Lobya bişib.
+w168	We made lentil soup.	Biz mərci şorbası bişirdik.
+w169	Roast the eggplant.	Badımcanı közlə.
+w170	Add a green pepper.	Bir yaşıl bibər əlavə et.
+w171	Cut the cabbage for the salad.	Salat üçün kələmi doğra.
+w172	Wash the lettuce carefully.	Kahını yaxşıca yu.
+w173	Add fresh cilantro to the soup.	Şorbaya təzə keşniş əlavə et.
+w174	Sprinkle dill over the potatoes.	Kartofun üstünə şüyüd səp.
+w175	Chop the parsley.	Cəfərini doğra.
+w176	This tea has mint in it.	Bu çayda nanə var.
+w177	We made sour cherry jam.	Biz albalı mürəbbəsi hazırladıq.
+w178	This peach is soft.	Bu şaftalı yumşaqdır.
+w179	I bought ripe apricots.	Mən yetişmiş ərik aldım.
+w180	These figs are sweet.	Bu əncirlər şirindir.
+w182	The ice cream is melting.	Dondurma əriyir.
+w183	The shop sells sweets.	Mağazada şirniyyat satılır.
+w184	I would like some chocolate.	Bir az şokolad istərdim.
+w185	Would you like a cookie?	Peçenye istəyirsən?
+w186	May I see the menu?	Menyuya baxa bilərəm?
+w187	One portion is enough for me.	Mənə bir porsiya kifayətdir.
+w189	This cake is very sweet.	Bu tort çox şirindir.
+w190	The lemon is sour.	Limon turşdur.
+w192	The soup is too salty.	Şorba çox duzludur.
+w193	The food is delicious.	Yemək dadlıdır.
+w194	We bought fresh bread.	Biz təzə çörək aldıq.
+w195	Keep cooked meat in the refrigerator.	Bişmiş əti soyuducuda saxla.
+w196	Do not eat raw chicken.	Çiy toyuq əti yemə.
+w198	This room has two windows.	Bu otağın iki pəncərəsi var.
+w200	Please open the window.	Zəhmət olmasa, pəncərəni aç.
+w201	There is a picture on the wall.	Divarda bir şəkil var.
+w202	This is a quiet place.	Bura sakit yerdir.
+w203	The keys are on the table.	Açarlar masanın üstündədir.
+w204	Please take a chair.	Zəhmət olmasa, bir stul götür.
+w205	It is time to go to bed.	Yatağa getmək vaxtıdır.
+w206	The bed is next to the window.	Çarpayı pəncərənin yanındadır.
+w207	I borrowed a book from my friend.	Mən dostumdan oxumaq üçün kitab götürdüm.
+w208	Can I borrow your pen?	Qələmini götürə bilərəm?
+w209	Write your name on the paper.	Adını kağıza yaz.
+w210	My bag is heavy.	Çantam ağırdır.
+w212	My phone is charging.	Telefonum şarj olunur.
+w214	The store closes at eight.	Mağaza saat səkkizdə bağlanır.
+w215	We bought fruit at the market.	Biz bazardan meyvə aldıq.
+w218	These shoes are comfortable.	Bu ayaqqabılar rahatdır.
+w219	He is wearing a white shirt.	O, ağ köynək geyinib.
+w221	I need a pair of socks.	Mənə bir cüt corab lazımdır.
+w223	That building is tall.	O bina hündürdür.
+w224	Our office is on the second floor.	Ofisimiz ikinci mərtəbədədir.
+w225	She is in the kitchen.	O, mətbəxdədir.
+w226	The bathroom is upstairs.	Hamam yuxarı mərtəbədədir.
+w227	We watch television in the living room.	Biz qonaq otağında televizora baxırıq.
+w228	My bedroom is small.	Yataq otağım kiçikdir.
+w229	The floor is wet.	Döşəmə yaşdır.
+w230	The ceiling is white.	Tavan ağdır.
+w231	Be careful on the stairs.	Pilləkəndə ehtiyatlı ol.
+w232	We have a small balcony.	Bizim kiçik balkonumuz var.
+w233	The children are playing in the yard.	Uşaqlar həyətdə oynayırlar.
+w234	There are flowers in the garden.	Bağda çiçəklər var.
+w235	Hang your coat in the wardrobe.	Paltonu şkafa as.
+w236	Put the book on the shelf.	Kitabı rəfə qoy.
+w237	Look in the mirror.	Güzgüyə bax.
+w238	The carpet is soft.	Xalça yumşaqdır.
+w239	Close the curtains.	Pərdələri bağla.
+w240	I need another pillow.	Mənə başqa yastıq lazımdır.
+w241	This quilt is warm.	Bu yorğan istidir.
+w242	The mattress is comfortable.	Döşək rahatdır.
+w243	Here is a clean towel.	Budur, təmiz dəsmal.
+w244	Wash your hands with soap.	Əllərini sabunla yu.
+w245	Where is my comb?	Darağım haradadır?
+w246	Clean the shoes with a brush.	Ayaqqabıları fırça ilə təmizlə.
+w247	The milk is in the refrigerator.	Süd soyuducudadır.
+w248	The bread is in the oven.	Çörək sobadadır.
+w249	The washing machine is running.	Paltaryuyan maşın işləyir.
+w250	Put the food in a container.	Yeməyi bir qaba qoy.
+w251	Put a plate on the table.	Masaya bir boşqab qoy.
+w252	Fill the glass with water.	Stəkanı su ilə doldur.
+w253	I would like a cup of coffee.	Bir fincan qəhvə istərdim.
+w254	Use a spoon for the soup.	Şorba üçün qaşıqdan istifadə et.
+w255	I need a fork.	Mənə çəngəl lazımdır.
+w256	This knife is sharp.	Bu bıçaq itidir.
+w257	The soup is in the pot.	Şorba qazandadır.
+w258	Heat the frying pan.	Tavanı qızdır.
+w259	Please take out the trash.	Zəhmət olmasa, zibili at.
+w260	Do you need a bag?	Sizə paket lazımdır?
+w261	The box is empty.	Qutu boşdur.
+w262	Put on your overcoat.	Paltonu geyin.
+w263	This jacket fits me.	Bu pencək mənə uyğundur.
+w264	I forgot my hat.	Papağımı unutdum.
+w265	She bought a blue skirt.	O, mavi yubka aldı.
+w266	This dress is beautiful.	Bu don gözəldir.
+w267	I need a new belt.	Mənə yeni kəmər lazımdır.
+w268	She is wearing a gold ring.	O, qızıl üzük taxıb.
+w270	Please keep your receipt.	Zəhmət olmasa, qəbzinizi saxlayın.
+w271	Can I pay in cash?	Nağd pulla ödəyə bilərəm?
+w273	This street is busy.	Bu küçə çox hərəkətlidir.
+w274	Baku is a large city.	Bakı böyük şəhərdir.
+w275	My grandparents live in a village.	Nənəm və babam kənddə yaşayırlar.
+w276	Which country are you from?	Siz hansı ölkədənsiniz?
+w277	Can you show me on the map?	Xəritədə mənə göstərə bilərsiniz?
+w278	Please write down the address.	Zəhmət olmasa, ünvanı yazın.
+w279	Our car is outside.	Maşınımız çöldədir.
+w280	The bus is late.	Avtobus gecikir.
+w281	The train leaves at nine.	Qatar saat doqquzda yola düşür.
+w282	The airplane is landing.	Təyyarə enir.
+w283	Let's take a taxi.	Gəl taksi ilə gedək.
+w284	I take the subway to work.	Mən işə metro ilə gedirəm.
+w286	Keep your passport in a safe place.	Pasportunu təhlükəsiz yerdə saxla.
+w287	Do I need a visa for this trip?	Bu səfər üçün mənə viza lazımdır?
+w288	We booked a room at a hotel.	Biz oteldə otaq sifariş etdik.
+w289	I enjoy travel.	Mən səyahəti sevirəm.
+w290	Our trip begins tomorrow.	Səfərimiz sabah başlayır.
+w291	How far is the airport?	Hava limanı nə qədər uzaqdadır?
+w292	The railway connects the two cities.	Dəmir yolu iki şəhəri birləşdirir.
+w293	Meet me at the railway station.	Mənimlə vağzalda görüş.
+w295	Get off at the next station.	Növbəti stansiyada düş.
+w296	We walked across the bridge.	Biz körpüdən piyada keçdik.
+w297	There is a fountain in the square.	Meydanda fəvvarə var.
+w298	We walked along the shore.	Biz sahil boyunca gəzdik.
+w299	They crossed the border.	Onlar sərhədi keçdilər.
+w300	We went through customs.	Biz gömrükdən keçdik.
+w302	My suitcase is heavy.	Çamadanım ağırdır.
+w303	Public transport is convenient here.	Burada ictimai nəqliyyat rahatdır.
+w304	I went to the store on foot.	Mən mağazaya piyada getdim.
+w305	She rides a bicycle to school.	O, məktəbə velosipedlə gedir.
+w306	The ship arrived at the port.	Gəmi limana çatdı.
+w307	We crossed the lake in a boat.	Biz gölü qayıqla keçdik.
+w308	The port is near the city.	Liman şəhərin yaxınlığındadır.
+w309	What is the distance between the two towns?	İki şəhər arasındakı məsafə nə qədərdir?
+w310	Are we going in the right direction?	Biz düzgün istiqamətdə gedirik?
+w311	The entrance is on the left.	Giriş soldadır.
+w312	Where is the exit?	Çıxış haradadır?
+w313	I have a reservation for two people.	İki nəfərlik rezervasiyam var.
+w315	Turn left at the next street.	Növbəti küçədə sola dön.
+w316	Take one step forward.	Bir addım irəli at.
+w317	Please come back tomorrow.	Zəhmət olmasa, sabah geri gəl.
+w318	Look up.	Yuxarı bax.
+w319	Go down the stairs.	Pilləkənlə aşağı düş.
+w320	Go straight ahead.	Düz get.
+w322	The station is far from here.	Stansiya buradan uzaqdır.
+w324	We need more time.	Bizə daha çox zaman lazımdır.
+w326	Please wait a minute.	Zəhmət olmasa, bir dəqiqə gözlə.
+w327	A minute has sixty seconds.	Bir dəqiqə altmış saniyədir.
+w328	Have a good day!	Gününüz xoş keçsin!
+w329	I will visit next week.	Gələn həftə qonaq gələcəyəm.
+w331	We moved here last year.	Biz keçən il buraya köçdük.
+w333	I read in the evening.	Mən axşam kitab oxuyuram.
+w334	The streets are quiet at night.	Gecə küçələr sakit olur.
+w335	Let's meet at noon.	Gəl günorta görüşək.
+w336	My class is on Monday.	Dərsim bazar ertəsidir.
+w337	The store opens on Tuesday.	Mağaza çərşənbə axşamı açılır.
+w338	We have a meeting on Wednesday.	Çərşənbə günü iclasımız var.
+w339	I work on Thursday.	Mən cümə axşamı işləyirəm.
+w340	See you on Friday.	Cümə günü görüşərik.
+w341	We are free on Saturday.	Şənbə günü boşuq.
+w342	The office is closed on Sunday.	Bazar günü ofis bağlıdır.
+w343	I am ready now.	Mən indi hazıram.
+w344	I am working today.	Mən bu gün işləyirəm.
+w345	I saw him yesterday.	Mən onu dünən gördüm.
+w347	I will call you later.	Sənə sonra zəng edəcəyəm.
+w348	Wash your hands before eating.	Yeməkdən əvvəl əllərini yu.
+w349	We arrived early.	Biz tez gəldik.
+w350	Do not be late.	Gec gəlmə.
+w351	I never drink coffee at night.	Mən gecə heç vaxt qəhvə içmirəm.
+w352	Which season do you like best?	Ən çox hansı fəsli sevirsən?
+w354	We swim in the summer.	Biz yayda üzürük.
+w355	The leaves turn yellow in the fall.	Payızda yarpaqlar saralır.
+w356	It snows here in the winter.	Burada qışda qar yağır.
+w369	Mark the date on your calendar.	Tarixi təqvimində qeyd et.
+w370	What is today's date?	Bu gün ayın neçəsidir?
+w371	We can learn from the past.	Biz keçmişdən öyrənə bilərik.
+w372	We are planning for the future.	Biz gələcək üçün plan qururuq.
+w373	What is the duration of the course?	Kursun müddəti nə qədərdir?
+w374	This is the first stage of the project.	Bu, layihənin birinci mərhələsidir.
+w375	This was an important period in our history.	Bu, tariximizdə mühüm dövr idi.
+w376	Put the pictures in the correct sequence.	Şəkilləri düzgün ardıcıllıqla düz.
+w377	The temperature is zero degrees.	Temperatur sıfır dərəcədir.
+w378	I need one ticket.	Mənə bir bilet lazımdır.
+w399	The hall has one thousand seats.	Zalda min oturacaq var.
+w400	The city has a population of one million.	Şəhərin əhalisi bir milyondur.
+w401	This is my first lesson.	Bu mənim birinci dərsimdir.
+w402	Take the second road on the right.	Sağdakı ikinci yola dön.
+w403	Our office is on the third floor.	Ofisimiz üçüncü mərtəbədədir.
+w405	The first quarter of the year ends in March.	İlin birinci rübü martda bitir.
+w407	I need three items.	Mənə üç ədəd lazımdır.
+w408	The sum of two and three is five.	İki ilə üçün cəmi beşdir.
+w409	There are ten students in total.	Cəmi on tələbə var.
+w410	We need a small amount of oil.	Bizə az miqdarda yağ lazımdır.
+w411	What is the weight of this bag?	Bu çantanın çəkisi nə qədərdir?
+w412	What size do you need?	Sizə hansı ölçü lazımdır?
+w413	I bought a pair of shoes.	Mən bir cüt ayaqqabı aldım.
+w414	We should protect nature.	Biz təbiəti qorumalıyıq.
+w415	The sun is shining.	Günəş parlayır.
+w416	I can see a bright star.	Mən parlaq bir ulduz görürəm.
+w417	The sky is clear.	Göy açıqdır.
+w419	People around the world use the internet.	Yer üzündə insanlar internetdən istifadə edirlər.
+w420	The sea is calm today.	Bu gün dəniz sakitdir.
+w421	There is a lake near the village.	Kəndin yaxınlığında göl var.
+w422	The mountain is covered in snow.	Dağ qarla örtülüb.
+w424	We planted a tree.	Biz bir ağac əkdik.
+w425	This flower smells lovely.	Bu çiçəyin gözəl ətri var.
+w426	She gave me a red rose.	O, mənə qırmızı gül verdi.
+w427	A leaf fell from the tree.	Ağacdan bir yarpaq düşdü.
+w428	The grass is wet.	Ot yaşdır.
+w429	There is a stone in my shoe.	Ayaqqabımın içində daş var.
+w430	The children are playing in the sand.	Uşaqlar qumda oynayırlar.
+w431	The soil is dry.	Torpaq qurudur.
+w434	The wind is strong today.	Bu gün külək güclüdür.
+w435	A cloud covered the sun.	Bir bulud günəşin qarşısını tutdu.
+w436	Stay away from the fire.	Oddan uzaq dur.
+w437	The road is covered in fog.	Yolu duman bürüyüb.
+w438	There is ice on the road.	Yolda buz var.
+w439	A storm is coming.	Fırtına yaxınlaşır.
+w440	We saw a rainbow after the rain.	Yağışdan sonra göy qurşağı gördük.
+w441	Water flows from the spring.	Bulaqdan su axır.
+w442	The village is in a valley.	Kənd vadidədir.
+w443	They live on an island.	Onlar adada yaşayırlar.
+w444	The ship crossed the ocean.	Gəmi okeanı keçdi.
+w445	The children are outside.	Uşaqlar çöldədirlər.
+w446	It rarely rains in this desert.	Bu səhrada nadir hallarda yağış yağır.
+w447	Flowers grow in the meadow.	Çəməndə çiçəklər bitir.
+w448	Plant the seed in the soil.	Toxumu torpağa ək.
+w449	A bird is sitting on a branch.	Budaqda bir quş oturub.
+w450	This animal lives in the forest.	Bu heyvan meşədə yaşayır.
+w451	The dog is sleeping.	İt yatır.
+w452	The cat is under the table.	Pişik masanın altındadır.
+w453	The horse is running.	At qaçır.
+w454	The cow is eating grass.	İnək ot yeyir.
+w455	There are sheep in the field.	Çöldə qoyunlar var.
+w456	The goat is near the fence.	Keçi hasarın yanındadır.
+w457	A bird is singing.	Bir quş oxuyur.
+w458	The duck is swimming in the pond.	Ördək gölməçədə üzür.
+w459	The goose is near the water.	Qaz suyun yanındadır.
+w460	The rooster woke me up.	Xoruz məni oyatdı.
+w461	A bee landed on the flower.	Çiçəyin üstünə bir arı qondu.
+w462	A butterfly flew past.	Yanımızdan bir kəpənək uçdu.
+w463	An ant is carrying a seed.	Qarışqa toxum daşıyır.
+w464	There is a spider on the wall.	Divarda hörümçək var.
+w465	We saw a snake in the grass.	Otda ilan gördük.
+w466	A bear lives in this forest.	Bu meşədə ayı yaşayır.
+w467	The rabbit is eating a carrot.	Dovşan yerkökü yeyir.
+w468	The fox ran into the forest.	Tülkü meşəyə qaçdı.
+w469	We heard a wolf at night.	Gecə canavar səsi eşitdik.
+w470	The lion is resting.	Şir dincəlir.
+w471	This region has a mild climate.	Bu bölgənin mülayim iqlimi var.
+w472	We must protect the environment.	Biz ətraf mühiti qorumalıyıq.
+w473	Air pollution is a serious problem.	Havanın çirklənməsi ciddi problemdir.
+w474	The drought damaged the crops.	Quraqlıq əkinlərə zərər vurdu.
+w475	Biodiversity is important for healthy ecosystems.	Biomüxtəliflik sağlam ekosistemlər üçün vacibdir.
+w476	The body needs rest.	Bədənin istirahətə ehtiyacı var.
+w477	My head hurts.	Başım ağrıyır.
+w478	Her hair is long.	Onun saçı uzundur.
+w479	Close your eyes.	Gözlərini yum.
+w480	My left ear hurts.	Sol qulağım ağrıyır.
+w481	My nose is blocked.	Burnum tutulub.
+w482	Please open your mouth.	Zəhmət olmasa, ağzını aç.
+w483	This tooth hurts.	Bu dişim ağrıyır.
+w486	Wash your hands before eating.	Yeməkdən əvvəl əllərini yu.
+w487	Raise your right arm.	Sağ qolunu qaldır.
+w488	I cut my finger.	Barmağımı kəsdim.
+w490	My knee hurts when I walk.	Yeriyəndə dizim ağrıyır.
+w491	My heart is beating fast.	Ürəyim sürətlə döyünür.
+w492	The nurse took a blood sample.	Tibb bacısı qan nümunəsi götürdü.
+w493	Where do you feel pain?	Harada ağrı hiss edirsiniz?
+w494	Ask the pharmacist about this medicine.	Bu dərman haqqında əczaçıdan soruşun.
+w495	I am sick today.	Mən bu gün xəstəyəm.
+w496	My neck feels stiff.	Boynum tutulub.
+w497	My shoulder hurts.	Çiynim ağrıyır.
+w498	I have pain in my lower back.	Belimdə ağrı var.
+w499	He was carrying a bag on his back.	O, kürəyində çanta daşıyırdı.
+w500	I have pain in my chest.	Sinəmdə ağrı var.
+w501	The doctor examined my abdomen.	Həkim qarnımı müayinə etdi.
+w502	My stomach hurts.	Mədəm ağrıyır.
+w503	The lungs help us breathe.	Ağciyərlər nəfəs almağımıza kömək edir.
+w504	The doctor examined his liver.	Həkim onun qaraciyərini müayinə etdi.
+w505	The doctor checked her kidneys.	Həkim onun böyrəklərini yoxladı.
+w506	The X-ray showed a broken bone.	Rentgen şəklində sınıq sümük göründü.
+w507	My muscles are sore after exercise.	Məşqdən sonra əzələlərim ağrıyır.
+w508	My skin is dry.	Dərim qurudur.
+w509	My fingernail broke.	Əlimin dırnağı qırıldı.
+w510	My lips are dry.	Dodaqlarım qurudur.
+w511	She touched the child's forehead.	O, uşağın alnına toxundu.
+w512	Your health is important.	Sağlamlığınız vacibdir.
+w513	He missed work because of illness.	O, xəstəlik səbəbindən işə gəlmədi.
+w514	The child has a fever.	Uşağın qızdırması var.
+w515	I have a cough.	Öskürəyim var.
+w516	I have a cold.	Mənə soyuq dəyib.
+w517	I have a headache.	Baş ağrım var.
+w518	The doctor examined the wound.	Həkim yaranı müayinə etdi.
+w519	The hospital is nearby.	Xəstəxana yaxınlıqdadır.
+w520	Is there a pharmacy near here?	Yaxınlıqda aptek var?
+w521	Call an ambulance!	Təcili yardım çağırın!
+w525	I am full, thank you.	Toxam, sağ olun.
+w526	I am thirsty after the walk.	Gəzintidən sonra susamışam.
+w527	I am happy to see you.	Səni gördüyümə görə xoşbəxtəm.
+w528	She looks sad today.	O, bu gün kədərli görünür.
+w529	We received joyful news.	Biz sevincli xəbər aldıq.
+w530	That was a scary movie.	O, qorxulu film idi.
+w531	The library is quiet.	Kitabxana sakitdir.
+w532	He feels nervous before the exam.	O, imtahandan əvvəl özünü əsəbi hiss edir.
+w534	What a beautiful garden!	Nə gözəl bağdır!
+w535	That is an ugly stain on the wall.	Divardakı o ləkə çirkindir.
+w536	This exercise is easy.	Bu tapşırıq asandır.
+w537	The question is difficult.	Sual çətindir.
+w538	The tea is hot.	Çay istidir.
+w539	The water is cold.	Su soyuqdur.
+w540	The door is open.	Qapı açıqdır.
+w541	The store is closed.	Mağaza bağlıdır.
+w542	Your room is clean.	Otağın təmizdir.
+w543	My shoes are dirty.	Ayaqqabılarım çirklidir.
+w544	This road is long.	Bu yol uzundur.
+w545	We took a short break.	Biz qısa fasilə verdik.
+w546	That tree is tall.	O ağac hündürdür.
+w547	The table is too low.	Masa çox alçaqdır.
+w548	The room is spacious.	Otaq genişdir.
+w549	This street is narrow.	Bu küçə dardır.
+w550	I need a thick blanket.	Mənə qalın örtük lazımdır.
+w551	This paper is thin.	Bu kağız nazikdir.
+w552	The suitcase is heavy.	Çamadan ağırdır.
+w553	This bag is light.	Bu çanta yüngüldür.
+w554	Our neighbors are friendly.	Qonşularımız mehribandırlar.
+w555	The waiter was polite.	Ofisiant nəzakətli idi.
+w556	It is rude to interrupt people.	İnsanların sözünü kəsmək kobud davranışdır.
+w558	Please be patient.	Zəhmət olmasa, səbirli ol.
+w559	That is a sensible decision.	Bu, ağıllı qərardır.
+w560	The wind is strong.	Külək güclüdür.
+w561	I feel weak today.	Bu gün özümü zəif hiss edirəm.
+w562	She is a brave person.	O, cəsarətli insandır.
+w563	He felt lazy on Sunday.	O, bazar günü özünü tənbəl hiss edirdi.
+w564	She is a hardworking student.	O, çalışqan tələbədir.
+w566	Are you ready to leave?	Getməyə hazırsan?
+w567	The bottle is empty.	Şüşə boşdur.
+w568	The bus is full.	Avtobus doludur.
+w569	This hotel is expensive.	Bu otel bahalıdır.
+w570	These tickets are inexpensive.	Bu biletlər ucuzdur.
+w572	I am worried about the exam.	Mən imtahana görə narahatam.
+w573	Is it possible to change the date?	Tarixi dəyişmək mümkündür?
+w574	It is important to arrive on time.	Vaxtında gəlmək vacibdir.
+w575	This extra step is unnecessary.	Bu əlavə addım lazımsızdır.
+w576	Your answer is correct.	Cavabın düzgündür.
+w577	This is the wrong address.	Bu, yanlış ünvandır.
+w578	We have different opinions.	Bizim fərqli fikirlərimiz var.
+w579	These two words are similar.	Bu iki söz oxşardır.
+w580	The walls are white.	Divarlar ağdır.
+w581	He is wearing a black coat.	O, qara palto geyinib.
+w582	This apple is red.	Bu alma qırmızıdır.
+w583	The flowers are yellow.	Çiçəklər sarıdır.
+w584	The leaves are green.	Yarpaqlar yaşıldır.
+w585	She has a blue bag.	Onun mavi çantası var.
+w586	I bought a pink shirt.	Mən çəhrayı köynək aldım.
+w587	These flowers are purple.	Bu çiçəklər bənövşəyidir.
+w588	His shoes are brown.	Onun ayaqqabıları qəhvəyidir.
+w589	The sky is gray today.	Bu gün göy bozdur.
+w590	She is wearing an orange dress.	O, narıncı don geyinib.
+w591	I know that feeling.	Mən o hissi tanıyıram.
+w592	The news brought us joy.	Xəbər bizə sevinc gətirdi.
+w593	I could hear sadness in her voice.	Onun səsində kədər hiss edirdim.
+w594	He has a fear of heights.	Onun hündürlük qorxusu var.
+w596	I have confidence in you.	Mənim sənə inamım var.
+w597	Trust is important in a friendship.	Dostluqda etibar vacibdir.
+w598	Treat everyone with respect.	Hər kəsə hörmətlə yanaş.
+w599	Her love for music is strong.	Onun musiqiyə sevgisi güclüdür.
+w600	She spoke about her family with affection.	O, ailəsi haqqında məhəbbətlə danışdı.
+w601	He feels a longing for home.	O, evinin həsrətini çəkir.
+w602	She expressed regret about her decision.	O, qərarına görə peşmanlığını bildirdi.
+w603	He smiled with satisfaction.	O, məmnunluqla gülümsədi.
+w604	The delay caused some worry.	Gecikmə bir qədər narahatlığa səbəb oldu.
+w605	She has an interest in science.	Onun elmə marağı var.
+w606	Learning a language takes patience.	Dil öyrənmək səbir tələb edir.
+w607	It takes courage to ask for help.	Kömək istəmək cəsarət tələb edir.
+w608	I appreciate your sincerity.	Sənin səmimiyyətini qiymətləndirirəm.
+w609	That is a fair decision.	Bu, ədalətli qərardır.
+w610	The rule seems unfair.	Qayda haqsız görünür.
+w611	My skin is sensitive.	Dərim həssasdır.
+w612	She is determined to finish the course.	O, kursu bitirməkdə qətiyyətlidir.
+w613	He is a reliable colleague.	O, etibarlı həmkardır.
+w614	Are you sure about the date?	Tarixdən əminsən?
+w615	I was disappointed with the result.	Nəticədən məyus oldum.
+w616	She is proud of her son.	O, oğlu ilə qürur duyur.
+w617	He is modest about his achievements.	O, nailiyyətləri barədə təvazökardır.
+w618	She is a responsible employee.	O, məsuliyyətli işçidir.
+w620	Please come early.	Zəhmət olmasa, tez gəl.
+w621	I go to work by bus.	Mən işə avtobusla gedirəm.
+w622	I can see the sea.	Mən dənizi görə bilirəm.
+w623	Look at this picture.	Bu şəklə bax.
+w624	Can you hear me?	Məni eşidirsən?
+w627	What did you say?	Nə dedin?
+w628	May I ask a question?	Sual verə bilərəm?
+w629	Please answer the question.	Zəhmət olmasa, suala cavab ver.
+w632	I understand this sentence.	Mən bu cümləni başa düşürəm.
+w633	I want a glass of water.	Mən bir stəkan su istəyirəm.
+w634	Please give me the book.	Zəhmət olmasa, kitabı mənə ver.
+w636	What should I do?	Mən nə etməliyəm?
+w637	I drink water with lunch.	Mən naharda su içirəm.
+w643	I live in Baku.	Mən Bakıda yaşayıram.
+w644	I love my family.	Mən ailəmi sevirəm.
+w645	I like this shirt.	Bu köynəyi bəyənirəm.
+w646	Can you help me?	Mənə kömək edə bilərsən?
+w647	Please open the door.	Zəhmət olmasa, qapını aç.
+w648	Close the window, please.	Pəncərəni bağla, zəhmət olmasa.
+w650	I need to finish my homework.	Mən ev tapşırığımı bitirməliyəm.
+w652	Please sit here.	Zəhmət olmasa, burada otur.
+w653	Do not stand in the doorway.	Qapının ağzında durma.
+w654	I get up at seven.	Mən saat yeddidə qalxıram.
+w655	The baby is sleeping.	Körpə yatır.
+w656	I wake up early.	Mən tez oyanıram.
+w657	She runs in the park.	O, parkda qaçır.
+w658	We walk around the city.	Biz şəhəri gəzirik.
+w659	Can you swim?	Üzə bilirsən?
+w660	Birds fly over the lake.	Quşlar gölün üstündən uçurlar.
+w661	The children are playing outside.	Uşaqlar çöldə oynayırlar.
+w662	We laughed at the joke.	Biz zarafata güldük.
+w663	Why is the baby crying?	Körpə niyə ağlayır?
+w664	Let me think for a moment.	Qoy bir az fikirləşim.
+w665	I think this is a good idea.	Mən düşünürəm ki, bu, yaxşı fikirdir.
+w666	I believe you.	Mən sənə inanıram.
+w667	Do not forget your keys.	Açarlarını unutma.
+w668	I remember your name.	Adını xatırlayıram.
+w669	Please remind me tomorrow.	Zəhmət olmasa, sabah mənə xatırlat.
+w670	I am looking for my phone.	Mən telefonumu axtarıram.
+w671	I found my keys.	Açarlarımı tapdım.
+w672	Do not lose your ticket.	Biletini itirmə.
+w674	Put the bag on the chair.	Çantanı stulun üstünə qoy.
+w675	Please bring some water.	Zəhmət olmasa, bir az su gətir.
+w676	Take this bag to the car.	Bu çantanı maşına apar.
+w677	We will stay here tonight.	Biz bu gecə burada qalacağıq.
+w678	When will you return?	Nə vaxt qayıdacaqsan?
+w679	Please send me the address.	Zəhmət olmasa, ünvanı mənə göndər.
+w680	Keep this receipt.	Bu qəbzi saxla.
+w681	They sell fresh bread here.	Burada təzə çörək satırlar.
+w682	Can I pay by card?	Kartla ödəyə bilərəm?
+w683	We can overcome this difficulty.	Biz bu çətinliyi aşa bilərik.
+w684	I cook dinner every evening.	Mən hər axşam şam yeməyi bişirirəm.
+w685	Fry the potatoes in oil.	Kartofu yağda qızart.
+w686	Boil the water first.	Əvvəlcə suyu qaynat.
+w687	Cut the bread into slices.	Çörəyi dilimlərə kəs.
+w688	Wash the fruit before eating it.	Meyvəni yeməzdən əvvəl yu.
+w689	I need to clean the kitchen.	Mən mətbəxi təmizləməliyəm.
+w690	Wear a warm coat.	İsti palto geyin.
+w691	The child undressed before taking a bath.	Uşaq çimməzdən əvvəl soyundu.
+w692	I want to change my appointment.	Görüş vaxtımı dəyişmək istəyirəm.
+w693	Choose the correct answer.	Düzgün cavabı seç.
+w694	She is drawing a flower.	O, çiçək çəkir.
+w695	Can you drive a car?	Maşın sürə bilirsən?
+w696	We need to decide today.	Biz bu gün qərar verməliyik.
+w698	She refused the offer.	O, təklifdən imtina etdi.
+w700	Please explain this rule.	Zəhmət olmasa, bu qaydanı izah et.
+w702	Let's discuss the plan.	Gəl planı müzakirə edək.
+w703	I suggest a short break.	Mən qısa fasilə təklif edirəm.
+w704	This job requires experience.	Bu iş təcrübə tələb edir.
+w705	Please confirm your reservation.	Zəhmət olmasa, rezervasiyanızı təsdiq edin.
+w706	He denied the accusation.	O, ittihamı inkar etdi.
+w707	We can solve this problem.	Biz bu problemi həll edə bilərik.
+w708	We need to investigate the cause.	Biz səbəbi araşdırmalıyıq.
+w709	I appreciate your help.	Köməyinizi qiymətləndirirəm.
+w710	We are planning a trip.	Biz səfər planlaşdırırıq.
+w711	The city is developing quickly.	Şəhər sürətlə inkişaf edir.
+w712	We must protect these trees.	Biz bu ağacları qorumalıyıq.
+w713	My family supports me.	Ailəm məni dəstəkləyir.
+w714	Let's create a new folder.	Gəl yeni qovluq yaradaq.
+w715	I want to improve my English.	İngilis dilimi yaxşılaşdırmaq istəyirəm.
+w717	What is your profession?	Peşəniz nədir?
+w718	Our office is on this street.	Ofisimiz bu küçədədir.
+w719	She works for a small company.	O, kiçik şirkətdə işləyir.
+w720	The manager is in a meeting.	Müdir iclasdadır.
+w721	The company hired a new employee.	Şirkət yeni işçi götürdü.
+w722	Our new coworker starts tomorrow.	Yeni əməkdaşımız sabah işə başlayır.
+w723	I receive my salary every month.	Mən maaşımı hər ay alıram.
+w724	The workers received their wages.	İşçilər əməkhaqlarını aldılar.
+w725	The meeting starts at ten.	İclas saat onda başlayır.
+w726	I have an appointment tomorrow.	Sabah görüşüm var.
+w727	Read the contract before signing it.	Müqaviləni imzalamazdan əvvəl oxu.
+w728	Please bring this document.	Zəhmət olmasa, bu sənədi gətir.
+w729	Your signature is required here.	Burada imzanız lazımdır.
+w730	I submitted my application yesterday.	Ərizəmi dünən təqdim etdim.
+w731	We finished the project on time.	Biz layihəni vaxtında bitirdik.
+w732	What is your plan for tomorrow?	Sabah üçün planın nədir?
+w733	My goal is to speak English confidently.	Məqsədim ingilis dilində inamla danışmaqdır.
+w734	We are waiting for the result.	Biz nəticəni gözləyirik.
+w735	The service was excellent.	Xidmət əla idi.
+w736	Your order is ready.	Sifarişiniz hazırdır.
+w737	We received your payment.	Ödənişinizi aldıq.
+w738	He paid off his debt.	O, borcunu ödədi.
+w739	The bank closes at five.	Bank saat beşdə bağlanır.
+w740	Can I pay with this card?	Bu kartla ödəyə bilərəm?
+w741	Is tax included in the price?	Vergi qiymətə daxildirmi?
+w742	We have a small budget.	Bizim kiçik büdcəmiz var.
+w743	Her monthly income has increased.	Onun aylıq gəliri artıb.
+w744	Travel is our biggest expense.	Səyahət bizim ən böyük xərcimizdir.
+w745	The business made a profit this year.	Müəssisə bu il mənfəət əldə etdi.
+w746	The storm caused damage to the roof.	Fırtına dama zərər vurdu.
+w749	She took the initiative and called the customer.	O, təşəbbüs göstərib müştəriyə zəng etdi.
+w752	Cooking is a useful skill.	Yemək bişirmək faydalı bacarıqdır.
+w753	He has an ability to learn languages quickly.	Onun dilləri tez öyrənmək qabiliyyəti var.
+w754	Finishing the course was a big achievement.	Kursu bitirmək böyük nailiyyət idi.
+w755	We celebrated our success.	Biz uğurumuzu qeyd etdik.
+w756	This is a good opportunity to practice.	Bu, məşq etmək üçün yaxşı imkandır.
+w757	This website is a useful resource.	Bu sayt faydalı resursdur.
+w758	The new system improves efficiency.	Yeni sistem səmərəliliyi artırır.
+w759	The quality of the food is excellent.	Yeməyin keyfiyyəti əladır.
+w760	Quality is more important than quantity.	Keyfiyyət kəmiyyətdən daha vacibdir.
+w761	Competition between the stores is strong.	Mağazalar arasında rəqabət güclüdür.
+w762	She is a successful entrepreneur.	O, uğurlu sahibkardır.
+w763	The project needs more investment.	Layihəyə daha çox sərmayə lazımdır.
+w765	The school is near our house.	Məktəb evimizin yaxınlığındadır.
+w766	She studies at a university.	O, universitetdə oxuyur.
+w767	I am a university student.	Mən universitet tələbəsiyəm.
+w768	The pupil raised her hand.	Şagird əlini qaldırdı.
+w769	Our lesson begins at nine.	Dərsimiz saat doqquzda başlayır.
+w770	There are twenty pupils in our class.	Sinfimizdə iyirmi şagird var.
+w771	May I ask a question?	Sual verə bilərəm?
+w772	I know the answer.	Mən cavabı bilirəm.
+w773	Write it in your notebook.	Bunu dəftərinə yaz.
+w774	I have an exam tomorrow.	Sabah imtahanım var.
+w775	Education opens new opportunities.	Təhsil yeni imkanlar açır.
+w776	I finished the assignment.	Mən tapşırığı bitirdim.
+w778	I borrowed a book from the library.	Mən kitabxanadan kitab götürdüm.
+w779	Look up this word in the dictionary.	Bu sözü lüğətdə axtar.
+w780	What does this word mean?	Bu söz nə deməkdir?
+w781	Read the sentence aloud.	Cümləni ucadan oxu.
+w782	This word has four letters.	Bu sözdə dörd hərf var.
+w783	We are learning the English alphabet.	Biz ingilis əlifbasını öyrənirik.
+w784	This book explains English grammar.	Bu kitab ingilis dilinin qrammatikasını izah edir.
+w785	Listen carefully to the pronunciation.	Tələffüzə diqqətlə qulaq as.
+w786	Is this translation correct?	Bu tərcümə düzgündür?
+w787	Read the text and answer the questions.	Mətni oxu və suallara cavab ver.
+w788	What is the meaning of this word?	Bu sözün mənası nədir?
+w789	Can you give me an example?	Mənə bir nümunə verə bilərsən?
+w790	Please follow the rule.	Zəhmət olmasa, qaydaya əməl et.
+w791	I made a mistake.	Mən səhv etdim.
+w792	Daily practice helps me improve.	Gündəlik məşq inkişaf etməyimə kömək edir.
+w793	What is your favorite school subject?	Ən sevdiyin məktəb fənni hansıdır?
+w794	Mathematics is my favorite subject.	Riyaziyyat ən sevdiyim fəndir.
+w795	I am studying biology.	Mən biologiya öyrənirəm.
+w796	We have a chemistry class today.	Bu gün kimya dərsimiz var.
+w797	Physics helps us understand motion.	Fizika hərəkəti başa düşməyimizə kömək edir.
+w798	In geography, we learn about different countries.	Coğrafiyada müxtəlif ölkələr haqqında öyrənirik.
+w799	Science helps us understand the world.	Elm dünyanı başa düşməyimizə kömək edir.
+w800	Reading increases our knowledge.	Oxumaq biliyimizi artırır.
+w801	This is a new concept for me.	Bu mənim üçün yeni anlayışdır.
+w803	Thank you for the clear explanation.	Aydın izaha görə təşəkkür edirəm.
+w804	We need proof before accepting this claim.	Bu iddianı qəbul etməzdən əvvəl bizə sübut lazımdır.
+w805	The report contains new evidence.	Hesabatda yeni dəlillər var.
+w808	She is doing research on plants.	O, bitkilər haqqında tədqiqat aparır.
+w809	Careful observation is important in science.	Elmdə diqqətli müşahidə vacibdir.
+w810	The theory explains these results.	Nəzəriyyə bu nəticələri izah edir.
+w811	We need to test this hypothesis.	Biz bu fərziyyəni yoxlamalıyıq.
+w812	The analysis took two days.	Təhlil iki gün çəkdi.
+w813	This table shows a comparison of prices.	Bu cədvəl qiymətlərin müqayisəsini göstərir.
+w814	People around the world learn English.	Dünyanın hər yerində insanlar ingilis dili öyrənirlər.
+w815	Education benefits society.	Təhsil cəmiyyətə fayda verir.
+w816	The state provides public services.	Dövlət ictimai xidmətlər göstərir.
+w817	The government announced a new plan.	Hökumət yeni plan elan etdi.
+w818	Everyone must follow the law.	Hər kəs qanuna əməl etməlidir.
+w819	Every child has a right to education.	Hər uşağın təhsil hüququ var.
+w822	The incident happened yesterday.	Hadisə dünən baş verdi.
+w823	What is the reason for the delay?	Gecikmənin səbəbi nədir?
+w824	We have a small problem.	Bizim kiçik problemimiz var.
+w825	We found a solution to the problem.	Biz problemin həllini tapdıq.
+w826	That is a good idea.	Bu, yaxşı fikirdir.
+w827	Please share your opinion.	Zəhmət olmasa, rəyinizi bildirin.
+w828	Today's topic is travel.	Bugünkü mövzu səyahətdir.
+w829	Everyone wants to live in peace.	Hər kəs sülh içində yaşamaq istəyir.
+w830	The war forced many families to leave.	Müharibə bir çox ailəni getməyə məcbur etdi.
+w831	Freedom is important to everyone.	Azadlıq hər kəs üçün vacibdir.
+w832	They are asking for justice.	Onlar ədalət tələb edirlər.
+w833	Equality is an important principle.	Bərabərlik mühüm prinsipdir.
+w834	The country celebrates its independence.	Ölkə öz müstəqilliyini qeyd edir.
+w835	Your safety comes first.	Sizin təhlükəsizliyiniz hər şeydən əvvəl gəlir.
+w836	Keep children away from danger.	Uşaqları təhlükədən uzaq tut.
+w837	His indecision delayed the project.	Onun qərarsızlığı layihəni gecikdirdi.
+w838	There is a time limit for this task.	Bu tapşırıq üçün vaxt məhdudiyyəti var.
+w839	Speaking two languages is an advantage.	İki dil bilmək üstünlükdür.
+w840	There is a shortage of clean water.	Təmiz su çatışmazlığı var.
+w841	There is a contradiction between these statements.	Bu fikirlər arasında ziddiyyət var.
+w842	They had an argument about money.	Onlar pul üstündə mübahisə etdilər.
+w843	Let's try a different approach.	Gəl fərqli yanaşmanı sınayaq.
+w844	Travel can change your view of the world.	Səyahət dünyaya baxışını dəyişə bilər.
+w845	I understand your point of view.	Mən sənin nöqteyi-nəzərini başa düşürəm.
+w846	Experience is a requirement for this job.	Təcrübə bu iş üçün şərtdir.
+w847	The working conditions are good.	İş şəraiti yaxşıdır.
+w848	The situation is improving.	Vəziyyət yaxşılaşır.
+w849	The school provides a friendly environment.	Məktəb mehriban mühit yaradır.
+w850	What is the value of this painting?	Bu rəsmin dəyəri nə qədərdir?
+w851	Honesty is an important principle.	Dürüstlük mühüm prinsipdir.
+w852	I do not understand the logic of this decision.	Bu qərarın məntiqini başa düşmürəm.
+w853	We need to understand the essence of the problem.	Biz problemin mahiyyətini başa düşməliyik.
+w854	Please tell me the truth.	Zəhmət olmasa, mənə həqiqəti de.
+w855	There is a possibility of rain.	Yağış ehtimalı var.
+w856	There is no certainty about the result.	Nəticə ilə bağlı müəyyənlik yoxdur.
+w857	There is uncertainty about the date.	Tarixlə bağlı qeyri-müəyyənlik var.
+w858	What is the difference between these words?	Bu sözlər arasında fərq nədir?
+w860	Sleep has an effect on memory.	Yuxunun yaddaşa təsiri var.
+w862	This is an important decision.	Bu, mühüm qərardır.
+w863	What is the main reason?	Əsas səbəb nədir?
+w864	The overall result was good.	Ümumi nəticə yaxşı idi.
+w865	Today is a special day.	Bu gün xüsusi gündür.
+w866	Please bring the relevant documents.	Zəhmət olmasa, müvafiq sənədləri gətirin.
+w867	This time is suitable for me.	Bu vaxt mənə uyğundur.
+w868	Water is essential for life.	Su həyat üçün zəruridir.
+w870	We need a specific date.	Bizə müəyyən tarix lazımdır.
+w871	We discussed various topics.	Biz müxtəlif mövzuları müzakirə etdik.
+w872	She gave a detailed explanation.	O, ətraflı izah verdi.
+w873	Your explanation is clear.	İzahın aydındır.
+w875	The instructions are simple.	Təlimatlar sadədir.
+w876	That is a logical conclusion.	Bu, məntiqli nəticədir.
+w877	We have made significant progress.	Biz əhəmiyyətli irəliləyiş əldə etmişik.
+w878	This is an efficient way to work.	Bu, səmərəli iş üsuludur.
+w879	We need a lasting solution.	Bizə davamlı həll lazımdır.
+w880	She is an independent person.	O, müstəqil insandır.
+w881	Friendship requires mutual respect.	Dostluq qarşılıqlı hörmət tələb edir.
+w882	My computer is slow today.	Bu gün kompüterim ləng işləyir.
+w883	I take my laptop to class.	Mən noutbukumu dərsə aparıram.
+w884	The child is reading on a tablet.	Uşaq planşetdə oxuyur.
+w885	The screen is too bright.	Ekran çox parlaqdır.
+w886	My keyboard is not working.	Klaviaturam işləmir.
+w887	Click the button with the mouse.	Siçanla düyməyə kliklə.
+w888	The internet is not working.	İnternet işləmir.
+w889	Connect to the wireless network.	Simsiz şəbəkəyə qoşul.
+w890	This website helps me learn English.	Bu sayt ingilis dili öyrənməyimə kömək edir.
+w891	Open the application on your phone.	Telefonunda tətbiqi aç.
+w892	This program is easy to use.	Bu proqramdan istifadə etmək asandır.
+w893	Save the file before closing it.	Faylı bağlamazdan əvvəl saxla.
+w894	Create a new folder.	Yeni qovluq yarat.
+w895	I took a picture of the sea.	Dənizin şəklini çəkdim.
+w896	I watched a short video.	Mən qısa video izlədim.
+w897	I cannot hear the sound.	Mən səsi eşitmirəm.
+w898	I sent you a message.	Mən sənə mesaj göndərdim.
+w899	Please send me an email.	Zəhmət olmasa, mənə e-poçt göndər.
+w901	The connection is weak.	Bağlantı zəifdir.
+w902	This computer needs more memory.	Bu kompüterə daha çox yaddaş lazımdır.
+w903	The information is stored in a database.	Məlumatlar məlumat bazasında saxlanılır.
+w904	A new update is available.	Yeni yeniləmə mövcuddur.
+w906	Do not delete this file.	Bu faylı silmə.
+w907	The search found three results.	Axtarış üç nəticə tapdı.
+w909	You can change this setting.	Bu parametri dəyişə bilərsən.
+w910	The algorithm sorts the results.	Alqoritm nəticələri sıralayır.
+w911	Artificial intelligence can help with translation.	Süni intellekt tərcüməyə kömək edə bilər.
+w912	This app protects your privacy.	Bu tətbiq məxfiliyinizi qoruyur.
+w913	Encryption helps protect information.	Şifrələmə məlumatları qorumağa kömək edir.
+w914	Check compatibility before installing the program.	Proqramı quraşdırmazdan əvvəl uyğunluğu yoxla.
+w915	I am from Azerbaijan.	Mən Azərbaycandanam.
+w916	My friend is Azerbaijani.	Dostum azərbaycanlıdır.
+w917	I speak Azerbaijani.	Mən Azərbaycan dilində danışıram.
+w918	I am learning English.	Mən ingilis dili öyrənirəm.
+w919	Baku is the capital of Azerbaijan.	Bakı Azərbaycanın paytaxtıdır.
+w920	Food is an important part of our culture.	Yemək mədəniyyətimizin mühüm hissəsidir.
+w921	This is an old family tradition.	Bu, qədim ailə ənənəsidir.
+w922	Every region has its own customs.	Hər bölgənin öz adətləri var.
+w923	We celebrate the holiday with our family.	Biz bayramı ailəmizlə qeyd edirik.
+w924	We are going to a wedding tomorrow.	Biz sabah toya gedirik.
+w925	When is your birthday?	Ad günün nə vaxtdır?
+w926	I bought a gift for my mother.	Anama hədiyyə aldım.
+w927	I listen to music every day.	Mən hər gün musiqi dinləyirəm.
+w928	This is my favorite song.	Bu mənim ən sevdiyim mahnıdır.
+w929	We watched a traditional dance.	Biz ənənəvi rəqsə baxdıq.
+w930	We went to the theater last night.	Biz dünən axşam teatra getdik.
+w931	I enjoy going to the movies.	Mən kinoya getməyi sevirəm.
+w932	There is a painting on the wall.	Divarda rəsm var.
+w933	She is interested in art.	Onun sənətə marağı var.
+w934	We celebrate Novruz in the spring.	Biz Novruzu yazda qeyd edirik.
+w935	My grandmother makes delicious pilaf.	Nənəm dadlı plov bişirir.
+w936	We made dolma with grape leaves.	Biz üzüm yarpağından dolma hazırladıq.
+w937	I would like a qutab filled with herbs.	Göyərti qutabı istərdim.
+w938	Would you like some baklava with your tea?	Çayınızla paxlava istəyirsiniz?
+w939	We make shekerbura for Novruz.	Biz Novruz üçün şəkərbura hazırlayırıq.
+w940	I would like a glass of ayran.	Bir stəkan ayran istərdim.
+w941	The water in the samovar is hot.	Samovardakı su istidir.
+w942	Tea is served in a pear-shaped glass.	Çay armudu stəkanda verilir.
+w944	We should preserve our cultural heritage.	Biz mədəni irsimizi qorumalıyıq.
+w945	She studies Azerbaijani literature.	O, Azərbaycan ədəbiyyatını öyrənir.
+w946	I enjoy reading poetry.	Mən poeziya oxumağı sevirəm.
+w947	We listened to mugham at the concert.	Biz konsertdə muğam dinlədik.
+w948	The ashiq played the saz and sang.	Aşıq saz çalıb oxudu.
+w357	The course starts in January.	Kurs yanvarda başlayır.
+w358	My birthday is in February.	Ad günüm fevraldadır.
+w359	We celebrate Novruz in March.	Biz Novruzu martda qeyd edirik.
+w360	The garden is beautiful in April.	Bağ apreldə gözəl olur.
+w361	Our exams are in May.	İmtahanlarımız maydadır.
+w362	The trip begins in June.	Səfər iyunda başlayır.
+w363	We are on vacation in July.	Biz iyulda məzuniyyətdəyik.
+w364	They are visiting us in August.	Onlar avqustda bizə qonaq gəlirlər.
+w365	The course begins in September.	Kurs sentyabrda başlayır.
+w366	We are moving in October.	Biz oktyabrda köçürük.
+w367	My birthday is in November.	Ad günüm noyabrdadır.
+w368	The year ends in December.	İl dekabrda bitir.
+w379	I need two tickets.	Mənə iki bilet lazımdır.
+w380	We have three chairs.	Bizim üç stulumuz var.
+w381	There are four people in the room.	Otaqda dörd nəfər var.
+w382	I work five days a week.	Mən həftədə beş gün işləyirəm.
+w383	The child is six years old.	Uşaq altı yaşındadır.
+w384	A week has seven days.	Bir həftədə yeddi gün var.
+w385	There are eight students in the room.	Otaqda səkkiz tələbə var.
+w386	We need nine plates.	Bizə doqquz boşqab lazımdır.
+w387	Please wait ten minutes.	Zəhmət olmasa, on dəqiqə gözlə.
+w388	The team has eleven players.	Komandada on bir oyunçu var.
+w389	A year has twelve months.	Bir ildə on iki ay var.
+w390	The trip takes twenty minutes.	Səfər iyirmi dəqiqə çəkir.
+w391	The meeting lasts thirty minutes.	İclas otuz dəqiqə davam edir.
+w392	This bag costs forty dollars.	Bu çanta qırx dollardır.
+w393	There are fifty seats in the hall.	Zalda əlli oturacaq var.
+w394	An hour has sixty minutes.	Bir saatda altmış dəqiqə var.
+w395	My grandfather is seventy years old.	Babamın yetmiş yaşı var.
+w396	The ticket costs eighty dollars.	Bilet səksən dollardır.
+w397	The lesson lasts ninety minutes.	Dərs doxsan dəqiqə davam edir.

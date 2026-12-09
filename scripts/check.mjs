@@ -1,0 +1,46 @@
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+import {normalize,loose,exactMatches,searchMatches,selectOnlineTranslation,isAllowedLength} from '../dist/core.mjs';
+import {renderStudyCard,pronunciationText,rankLearningEntries,partOfSpeech,levelName,registerName} from '../dist/learning.mjs';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const data=JSON.parse(fs.readFileSync(path.join(root,'dist/data.json'),'utf8'));
+const all=[...data.entries,...data.phrases],ids=new Set(),headwords=new Set(),categories=new Set(data.categories.map(c=>c.id)),refs=new Set(data.references.map(r=>r.id));
+assert.ok(data.entries.length>=650);assert.ok(data.phrases.length>=100);
+for(const item of all){assert.ok(item.id&&!ids.has(item.id),`duplicate ID ${item.id}`);ids.add(item.id);assert.ok(typeof item.az==='string'&&item.az.trim());assert.ok(typeof item.en==='string'&&item.en.trim());assert.ok(categories.has(item.category),`unknown category ${item.category}`);assert.ok(!/[\u0400-\u04ff]/u.test(item.az),`unexpected Cyrillic ${item.az}`);assert.ok(!item.source||refs.has(item.source),`unknown reference ${item.source}`);assert.equal(!!item.exampleAz,!!item.exampleEn,`incomplete example ${item.id}`);assert.ok(exactMatches(data,item.az).some(x=>x.id===item.id),`unreachable entry ${item.az}`);}
+for(const item of data.entries){assert.ok(!headwords.has(normalize(item.az)),`duplicate headword ${item.az}`);headwords.add(normalize(item.az));assert.ok(['Essential','Everyday','Expressive'].includes(item.level));assert.ok(item.pos);}
+for(const item of data.phrases)assert.ok(['Neutral','Informal','Polite'].includes(item.register));
+assert.equal(normalize('  NECƏSİNİZ?  '),'necəsiniz');assert.notEqual(normalize('ı'),normalize('i'));
+assert.equal(loose('Çörək'),'corek');assert.equal(exactMatches(data,'cay').length,0);assert.equal(searchMatches(exactMatches(data,'çay')[0],'cay'),true);
+assert.equal(exactMatches(data,'ÇAY!')[0].en,'tea; river');
+assert.ok(exactMatches(data,'you','en-az').some(x=>x.az==='sən'));assert.ok(exactMatches(data,'you','en-az').some(x=>x.az==='siz'));
+assert.ok(exactMatches(data,"I'm sorry.",'en-az').length>0);
+assert.equal(exactMatches(data,'Necəsən?')[0].register,'Informal');assert.equal(exactMatches(data,'Necəsiniz?')[0].register,'Polite');
+assert.equal(exactMatches(data,'Zəhmət olmasa, bir stəkan çay verin.')[0].en,'Could I have a glass of tea, please?');
+assert.equal(isAllowedLength('ə'.repeat(240)),true);assert.equal(isAllowedLength('a'.repeat(241)),false);assert.equal(isAllowedLength('😀'.repeat(200)),false);
+const packet={responseStatus:200,responseData:{translatedText:'Hi, Bill. How are you?'},matches:[{segment:'Salam Bil. Necəsən?',translation:'Hi, Bill. How are you?',source:'az-AZ',target:'en-GB',match:.87},{segment:'Salam, necəsən?',translation:'Hi, how are you?',source:'az-AZ',target:'en-GB','created-by':'MT!',match:.85}]};
+assert.equal(selectOnlineTranslation(packet,'Salam, necəsən?'),'Hi, how are you?');
+assert.throws(()=>selectOnlineTranslation({...packet,matches:[packet.matches[0]]},'Salam, necəsən?'),/uyğun gəlmədi/);
+assert.throws(()=>selectOnlineTranslation({responseStatus:200,matches:[]},'Salam'),/uyğun gəlmədi/);
+assert.throws(()=>selectOnlineTranslation({responseStatus:429},'Salam'),/gündəlik/);
+assert.throws(()=>selectOnlineTranslation({responseStatus:403},'Salam'),/bilmədi/);
+const html=fs.readFileSync(path.join(root,'dist/index.html'),'utf8');const htmlIds=[...html.matchAll(/\bid="([^"]+)"/g)].map(m=>m[1]);assert.equal(new Set(htmlIds).size,htmlIds.length,'duplicate HTML IDs');
+const app=fs.readFileSync(path.join(root,'dist/app.js'),'utf8');for(const match of app.matchAll(/\$\('#([a-zA-Z0-9-]+)'\)/g))assert.ok(htmlIds.includes(match[1]),`missing DOM target ${match[1]}`);
+for(const name of ['app.js','style.css','core.mjs','learning.mjs','speech.mjs','experience.mjs','topics.mjs','numbers.mjs','quiz.mjs','microphone.mjs','guide.mjs','data.json','icon.svg','manifest.webmanifest'])assert.ok(fs.statSync(path.join(root,'dist',name)).size>0);
+assert.match(html,/<html lang="az">/);
+for(const level of ['Essential','Everyday','Expressive'])assert.ok(html.includes(`<option value="${level}">${levelName(level)}</option>`));
+for(const register of ['Neutral','Informal','Polite'])assert.ok(html.includes(`<option value="${register}">${registerName(register)}</option>`));
+for(const item of all){if(item.note)assert.ok(item.noteAz?.trim(),`untranslated usage note ${item.id}`);const card=renderStudyCard(item,{saved:true,category:'Sözlər'});assert.match(card,/<h3 lang="en">/);assert.ok(card.includes(`data-save="${item.id}"`));assert.ok(card.includes(`data-speak="${item.id}"`));if(item.exampleEn){assert.ok(card.includes(`data-speak-example="${item.id}"`));assert.equal(typeof pronunciationText(item,true),'string');}}
+for(const reference of data.references)assert.ok(reference.titleAz&&reference.noteAz,`untranslated reference ${reference.id}`);
+const apple=data.entries.find(x=>x.az==='alma');const appleCard=renderStudyCard(apple,{category:'Yemək və kafe'});
+assert.ok(appleCard.indexOf('<h3 lang="en">apple</h3>')<appleCard.indexOf('<p class="word-meaning" lang="az">alma</p>'));
+assert.ok(appleCard.indexOf('<p lang="en">I eat an apple.</p>')<appleCard.indexOf('<p lang="az">Mən alma yeyirəm.</p>'));
+assert.equal(pronunciationText(apple),'apple');assert.equal(pronunciationText(apple,true),'I eat an apple.');
+assert.equal(rankLearningEntries(data.entries,'apple')[0].id,apple.id);
+assert.equal(rankLearningEntries(data.entries,'alma')[0].id,apple.id);
+assert.equal(partOfSpeech('noun / verb'),'isim / feil');
+const online={id:'custom-test',az:'Nümunə',en:'I am ready; are you ready (too)?',machine:true};
+assert.equal(pronunciationText(online),online.en);assert.ok(renderStudyCard(online,{}).includes(online.en));
+const unsafe={...apple,en:'<img src=x onerror=alert(1)>',noteAz:'<script>bad</script>',register:'Neutral'};assert.ok(!renderStudyCard(unsafe,{}).includes('<img'));assert.ok(!renderStudyCard(unsafe,{}).includes('<script>'));
+console.log(`PASS: ${data.entries.length} words, ${data.phrases.length} phrases; matching and translation safeguards; Azerbaijani UI labels and notes; English-first cards, examples, audio text, filters, preserved IDs, and escaped content.`);

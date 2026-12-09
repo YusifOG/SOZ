@@ -1,0 +1,18 @@
+id	az	en	category	register	page	noteAz
+p186	Mən könüllüyəm.	I'm a volunteer.	work	Neutral	7	Peşə və rol bildirən tək isimdən əvvəl «a» və ya «an» işlənir.
+p187	İşığı söndürün, zəhmət olmasa.	Please turn off the light.	home	Polite	11	«Turn off» işığı və cihazı söndürmək üçün işlənir.
+p188	Sizə kömək edim?	Can I help you?	essentials	Polite	15	Kömək təklif etmək üçün təbii ifadədir.
+p189	Mənə dincəlmək lazımdır.	I need to rest.	body	Neutral	13	«Need to» ifadəsindən sonra feil başlanğıc formada gəlir.
+p190	Mənə ayaqqabı almaq lazımdır.	I need to buy shoes.	home	Neutral	13	«Need to buy» almağın lazım olduğunu bildirir.
+p191	Mənə səhər tez durmaq lazımdır.	I need to get up early in the morning.	time	Neutral	13	«Get up» yataqdan qalxmaq deməkdir.
+p192	Mənə çörək lazım deyil.	I don't need any bread.	food	Neutral	13	«Bread» adətən sayılmır; burada «a bread» deyilmir.
+p193	Bağışlayın, kafe haradadır?	Excuse me, where is the café?	travel	Polite	15	«Excuse me» diqqəti nəzakətlə cəlb edir. «Café» sözündən əvvəl burada «the» işlənir.
+p194	Əllərimi harada yuya bilərəm?	Where can I wash my hands?	travel	Neutral	15	İngiliscədə «my hands» deyilir. Azərbaycan dilində hər iki əl üçün cəm forması verilib.
+p195	İsti su gəlmir.	There is no hot water.	home	Neutral	16	Evdə isti suyun olmadığını bildirmək üçün təbii ifadədir.
+p196	Su gəlmir.	There is no running water.	home	Neutral	16	Burada krandan suyun gəlməməsi nəzərdə tutulur.
+p197	Tualet kağızı yoxdur.	There is no toilet paper.	home	Neutral	16	«Toilet paper» sayılmayan isimdir; burada «is» işlənir.
+p198	Sabun yoxdur.	There is no soap.	home	Neutral	16	«Soap» bu mənada adətən sayılmır.
+p199	Dişim ağrıyır.	I have a toothache.	body	Neutral	16	İngiliscədə «a toothache» ifadəsi işlənir.
+p200	Qarnım ağrıyır.	I have a stomachache.	body	Neutral	16	Bu cümlə qarın ağrısını bildirir, ishalı deyil. Mənbədəki uyğun gəlməyən ingiliscə qarşılıq düzəldilib.
+p201	Bağışlayın, başa düşmürəm.	I'm sorry, I don't understand.	learning	Polite	15	Hazırda başa düşmədiyinizi bildirir; «didn't understand» keçmiş zamandır.
+p202	Başa düşürsünüz?	Do you understand?	learning	Polite	15	Burada nəzakətli «siz» forması verilib. İngiliscədə «you» həm «sən», həm də «siz» üçün işlənir.
